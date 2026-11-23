@@ -616,7 +616,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T18:33:25.694Z",
+    "last_updated": "2026-11-23T22:42:43.991Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Fuse applications, articles, and plugins",
@@ -625,7 +625,7 @@
       "language": null,
       "license": null,
       "last_commit": "2019-02-25T19:19:14Z",
-      "open_issues": 1,
+      "open_issues": 0,
       "owner": "fuse-compound",
       "repo": "awesome-fuse",
       "stars": 362,
